@@ -9,4 +9,4 @@ jobs:
             - name: PHP-Version anzeigen
               run: php -v
             - name: Syntax aller PHP-Dateien pruefen
-              run: find . -name "*.php" -print0 | xargs -0 -n php -l
+              run: find . -name "*.php" -print0 | xargs -0 -n 1 php -l
